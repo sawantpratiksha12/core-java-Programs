@@ -1,12 +1,10 @@
-package chatapplication;
-
+package task3;
 import java.io.IOException;
 import java.net.ServerSocket;
 import java.net.Socket;
 import java.util.HashSet;
 import java.util.Set;
-
-public class ChatServer {
+public class ChatSever {
 	private static Set<ClientHandler>clientHandlers=new HashSet<>();
 	public static void main(String[] args) {
 		   System.out.println("Server started...");
@@ -43,3 +41,5 @@ public class ChatServer {
 	
 
 	}
+
+

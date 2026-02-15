@@ -1,4 +1,4 @@
-package chatapplication;
+package task3;
 
 import java.io.BufferedReader;
 import java.io.IOException;
@@ -44,5 +44,3 @@ public class ChatClient {
 	
 
 	}
-
-

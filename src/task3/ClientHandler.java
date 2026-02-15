@@ -1,4 +1,4 @@
-package chatapplication;
+package task3;
 
 import java.io.BufferedReader;
 import java.io.IOException;
@@ -24,13 +24,13 @@ import java.util.*;
 	            String message;
 	            while ((message = in.readLine()) != null) {
 	                System.out.println("Received: " + message);
-	                ChatServer.broadcast(message, this);
+	                ChatSever.broadcast(message, this);
 	            }
 
 	        } catch (IOException e) {
 	            e.printStackTrace();
 	        } finally {
-	            ChatServer.removeClient(this);
+	            ChatSever.removeClient(this);
 	            try {
 	                socket.close();
 	            } catch (IOException e) {
@@ -44,5 +44,4 @@ import java.util.*;
 	    }
 	}
 
-	
 	
